@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d2d">
+  <title>Timo.time - Legal Documents</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; padding: clamp(22px, 5vw, 64px); background: linear-gradient(135deg, #101d2d, #173b53 58%, #352849); color: #f5f8fc; }
+    main { width: min(100%, 860px); margin: 0 auto; }
+    header { margin-bottom: 32px; }
+    .back-link { color: #d7eaff; text-decoration: none; }
+    .back-link:hover { text-decoration: underline; }
+    h1 { margin: 28px 0 8px; font-size: clamp(34px, 7vw, 56px); font-weight: 550; letter-spacing: -.055em; }
+    .intro { color: rgba(235,243,250,.7); line-height: 1.6; }
+    .document { margin: 20px 0; padding: clamp(22px, 4vw, 38px); border: 1px solid rgba(255,255,255,.14); border-radius: 20px; background: rgba(255,255,255,.06); }
+    .document h2 { margin: 0 0 6px; font-size: clamp(24px, 4vw, 32px); letter-spacing: -.035em; }
+    .document h3 { margin: 24px 0 8px; font-size: 17px; }
+    .document p, .document li { color: rgba(245,248,252,.82); font-size: 15px; line-height: 1.75; }
+    .document p { margin: 9px 0; }
+    .document ul { padding-left: 24px; }
+    a { color: #b9ddff; overflow-wrap: anywhere; }
+    .report-trigger { margin-top: 18px; }
+    .dialog-backdrop { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; padding: 20px; overflow-y: auto; background: rgba(3,9,17,.78); }
+    .dialog-backdrop[hidden] { display: none; }
+    .report-dialog { width: min(100%, 720px); max-height: calc(100vh - 40px); overflow-y: auto; background: #f5f8fc; color: #101d2d; box-shadow: 0 24px 80px rgba(0,0,0,.55); }
+    .report-dialog h2 { color: #101d2d; }
+    .report-dialog p, .report-dialog label { color: #26394d; }
+    .report-dialog input, .report-dialog textarea { border: 1px solid #8ba0b4; background: #fff; color: #101d2d; }
+    .report-dialog input::placeholder, .report-dialog textarea::placeholder { color: #627487; }
+    .report-dialog input:focus-visible, .report-dialog textarea:focus-visible { outline-color: #245b88; }
+    .dialog-heading { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+    .dialog-heading button { flex: none; padding: 8px 12px; }
+    body.dialog-open { overflow: hidden; }
+    form { display: grid; gap: 16px; margin-top: 22px; }
+    label { display: grid; gap: 7px; font-size: 15px; font-weight: 600; }
+    input, textarea { width: 100%; padding: 12px 14px; border: 1px solid rgba(255,255,255,.24); border-radius: 10px; background: rgba(7,17,29,.55); color: #f5f8fc; font: inherit; }
+    textarea { min-height: 105px; resize: vertical; }
+    input::placeholder, textarea::placeholder { color: rgba(235,243,250,.48); }
+    button { justify-self: start; padding: 12px 20px; border: 0; border-radius: 10px; background: #b9ddff; color: #101d2d; font: inherit; font-weight: 700; cursor: pointer; }
+    button:hover { background: #d7eaff; }
+    :focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="back-link" href="https://timotime.vercel.app/">← Back to Timo.time</a>
+      <br>
+      <button class="report-trigger" id="open-report" type="button" aria-haspopup="dialog" aria-controls="report-dialog">Report an issue</button>
+      <h1>Timo.time - Legal Documents</h1>
+      <p class="intro">Policies and terms for using Timo.time.</p>
+    </header>
+
+    <article class="document" id="privacy-policy">
+      <h2>1. Privacy Policy</h2>
+      <p>Timo.time is operated by Doufus Studios and is available at <a href="https://timotime.vercel.app/">timotime.vercel.app</a>. This policy explains how information is handled when you use the app or send an issue report.</p>
+
+      <h3>1. Information stored in your browser</h3>
+      <p>Timo.time does not require an account. App settings, focus history, and notepad entries are stored in your browser on your device to support the app's features. This information is not sent to our servers by the app. It may be removed by clearing the app's site data or browser storage.</p>
+
+      <h3>2. Issue reports</h3>
+      <p>If you submit the issue-report form on this page, the information you enter—including your name, issue reason, improvement suggestion, and any further comments—is sent to Formspree for delivery to us. Formspree processes and may retain that submission under its own privacy practices. Do not include passwords, sensitive personal information, or information you do not want shared with us and our form provider. You can also use the form without entering optional further comments.</p>
+
+      <h3>3. How we use information</h3>
+      <p>We use browser-stored information to provide the app's features and use issue-report submissions to understand and respond to feedback. We do not sell or rent your information. We cannot control Formspree's handling or retention of submitted reports; please review Formspree's privacy information before submitting.</p>
+
+      <h3>4. Contact</h3>
+      <p>For questions or privacy concerns, email <a href="mailto:doufusstudio.support@gmail.com">doufusstudio.support@gmail.com</a> or use the issue-report form below.</p>
+    </article>
+
+    <article class="document" id="terms-of-service">
+      <h2>2. Terms of Service</h2>
+      <p>These Terms govern your use of Timo.time, available at <a href="https://timotime.vercel.app/">timotime.vercel.app</a> and operated by Doufus Studios. By using the app, you agree to these Terms.</p>
+
+      <h3>1. Local app data</h3>
+      <p>No account is required. App settings, focus history, and notepad entries are stored in your browser on your device. You are responsible for keeping any information you want to preserve; clearing browser data or device problems may remove it.</p>
+
+      <h3>2. Permitted use</h3>
+      <p>Timo.time is provided for personal productivity use. You agree not to misuse the service, interfere with its operation, or use it in violation of applicable law.</p>
+
+      <h3>3. Ownership</h3>
+      <p>The Timo.time name, design, interface, and original assets are owned by Doufus Studios or used with permission. Do not copy or redistribute them without authorization, except where applicable law permits.</p>
+
+      <h3>4. Availability and liability</h3>
+      <p>Timo.time is provided on an “as is” and “as available” basis, without warranties to the extent permitted by law. Features may change or become unavailable, and locally stored data may be lost. To the extent permitted by law, Doufus Studios is not liable for indirect or consequential loss arising from use of the app.</p>
+
+      <h3>5. Issue reports</h3>
+      <p>Issue reports are submitted through Formspree and are not public posts. Do not submit confidential or sensitive information through the form. Submitting a report does not guarantee a response or that a suggested change will be made.</p>
+
+      <h3>6. Changes to these Terms</h3>
+      <p>We may update these Terms as the app changes. Continued use of Timo.time after an update means you accept the updated Terms.</p>
+    </article>
+
+    <div class="dialog-backdrop" id="report-backdrop" hidden>
+      <section class="document report-dialog" id="report-dialog" role="dialog" aria-modal="true" aria-labelledby="report-heading">
+        <div class="dialog-heading">
+          <h2 id="report-heading">Report an issue</h2>
+          <button id="close-report" type="button" aria-label="Close issue report">Close</button>
+        </div>
+        <p>Use this form to tell us about a problem or suggest an improvement. Required fields are marked.</p>
+        <form action="https://formspree.io/f/xnpdeedd" method="POST">
+        <label for="report-name">What should we call you? (required)
+          <input id="report-name" name="name" type="text" autocomplete="name" required>
+        </label>
+        <label for="issue-reason">Reason for issue/report (required, 160 characters max)
+          <textarea id="issue-reason" name="reason" maxlength="160" required></textarea>
+        </label>
+        <label for="issue-improvement">How can we improve this issue? (required, 160 characters max)
+          <textarea id="issue-improvement" name="improvement" maxlength="160" required></textarea>
+        </label>
+        <label for="issue-comments">Any further comments? (optional, 50 characters max)
+          <textarea id="issue-comments" name="comments" maxlength="50"></textarea>
+        </label>
+          <button type="submit">Submit issue</button>
+        </form>
+      </section>
+    </div>
+  </main>
+  <script>
+    const reportBackdrop = document.getElementById('report-backdrop');
+    const openReportButton = document.getElementById('open-report');
+    const closeReportButton = document.getElementById('close-report');
+
+    function closeReport() {
+      reportBackdrop.hidden = true;
+      document.body.classList.remove('dialog-open');
+      openReportButton.focus();
+    }
+
+    openReportButton.addEventListener('click', () => {
+      reportBackdrop.hidden = false;
+      document.body.classList.add('dialog-open');
+      document.getElementById('report-name').focus();
+    });
+    closeReportButton.addEventListener('click', closeReport);
+    reportBackdrop.addEventListener('click', event => {
+      if (event.target === reportBackdrop) closeReport();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !reportBackdrop.hidden) closeReport();
+    });
+  </script>
+</body>
+</html>
